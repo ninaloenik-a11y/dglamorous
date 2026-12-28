@@ -32,3 +32,11 @@ The supplied design includes placeholder contact information. Update the company
 - `public/design/booking/booking.html`
 
 Review service coverage, booking submission destination and privacy/terms content before production deployment.
+
+
+## Official contact details configured
+- Email: dflourishingglamorousltd@gmail.com
+- Calls: 07059880026 (+234 705 988 0026)
+- WhatsApp: 08034148667 (+234 803 414 8667)
+
+WhatsApp calls-to-action use the WhatsApp brand mark and open the official WhatsApp number. Phone links use the call number, and the email address opens the visitor's email app.
