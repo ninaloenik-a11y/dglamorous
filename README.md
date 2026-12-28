@@ -40,3 +40,12 @@ Review service coverage, booking submission destination and privacy/terms conten
 - WhatsApp: 08034148667 (+234 803 414 8667)
 
 WhatsApp calls-to-action use the WhatsApp brand mark and open the official WhatsApp number. Phone links use the call number, and the email address opens the visitor's email app.
+
+
+## Browser favicon
+The browser tab favicon is configured in `index.html`. It uses the supplied company emblem:
+- `public/favicon.ico` (16/32/48 px)
+- `public/favicon-48.png`
+- `public/favicon-512.png`
+- `public/apple-touch-icon.png`
+The favicon is served from the site's root by Vite in development and production builds.
